@@ -1,0 +1,23 @@
+{
+  "name": "super-cobra",
+  "version": "1.0.0",
+  "description": "Super Cobra (1981) browser game",
+  "main": "src/main.js",
+  "scripts": {
+    "test": "jest",
+    "build": "browserify src/main.js -o dist/bundle.js",
+    "start": "npm run build && python3 -m http.server 3000"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ],
+    "clearMocks": true
+  },
+  "devDependencies": {
+    "browserify": "^17.0.0",
+    "jest": "^27.5.1",
+    "jest-environment-jsdom": "^27.5.1"
+  }
+}
